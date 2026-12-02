@@ -1,0 +1,4 @@
+interface:
+  display_name: "KTL 회의록"
+  short_description: "KTL 별지 제3호서식에 공문서 문체로 한 쪽짜리 회의록 작성"
+  default_prompt: "$ktl-meeting-minutes 첨부한 회의 메모와 참석자 명단으로 KTL 회의록을 한 장으로 작성해 줘."

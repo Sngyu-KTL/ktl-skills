@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ktl-meeting-minutes",
+  "version": "1.1.0",
+  "description": "회의명, 일시, 장소, 참석자 정보를 먼저 확인하고, 한국산업기술시험원 별지 제3호서식으로 한 쪽짜리 한글 회의록을 작성합니다.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "KTL 회의록",
+        "shortDescription": "회의 정보를 확인하고 별지 제3호서식으로 한글 회의록 작성",
+        "longDescription": "회의명, 일시, 장소, 참석자 정보를 먼저 확인하고, 한국산업기술시험원 별지 제3호서식으로 한 쪽짜리 한글 회의록을 작성합니다.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "회의 메모를 바탕으로 KTL 회의록을 작성해 줘."
+        ]
+      }
+    }
+  }
+}

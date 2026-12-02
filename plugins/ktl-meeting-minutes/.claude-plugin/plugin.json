@@ -1,0 +1,8 @@
+{
+  "name": "ktl-meeting-minutes",
+  "version": "1.1.0",
+  "description": "회의명, 일시, 장소, 참석자 정보를 먼저 확인하고, 한국산업기술시험원 별지 제3호서식으로 한 쪽짜리 한글 회의록을 작성합니다.",
+  "author": {
+    "name": "Sngyu-KTL"
+  }
+}
