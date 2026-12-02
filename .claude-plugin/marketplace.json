@@ -1,5 +1,8 @@
 {
   "name": "ktl-minutes",
+  "metadata": {
+    "description": "KTL 한글 회의록 작성 플러그인"
+  },
   "owner": {
     "name": "Sngyu-KTL"
   },

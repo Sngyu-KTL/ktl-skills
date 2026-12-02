@@ -2,7 +2,17 @@
 
 회의 메모나 녹취를 한국산업기술시험원 별지 제3호서식에 맞춘 한 쪽짜리 한글 회의록으로 정리합니다. Codex와 Claude Code는 같은 작성 지침과 서식을 사용합니다.
 
-[Codex 설치](#codex-설치) | [Claude Code 설치](#claude-code-설치) | [배포 파일](https://github.com/Sngyu-KTL/ktl-meeting-minutes/releases/latest)
+## 한 줄 설치
+
+Node.js와 Git이 설치된 컴퓨터의 터미널에 다음 한 줄을 붙여 넣습니다. 실행 가능한 Codex와 Claude Code를 찾아 각각의 플러그인 목록에 등록합니다.
+
+```sh
+npx --yes github:Sngyu-KTL/ktl-meeting-minutes
+```
+
+한쪽에만 설치하려면 명령 끝에 `--codex` 또는 `--claude`를 붙입니다. 설치한 뒤 새 채팅에서 “KTL 회의록 작성해 줘”라고 요청합니다.
+
+[Codex 직접 설치](#codex-설치) | [Claude Code 직접 설치](#claude-code-설치) | [배포 파일](https://github.com/Sngyu-KTL/ktl-meeting-minutes/releases/latest)
 
 ## 사용 방법
 
