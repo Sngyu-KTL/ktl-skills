@@ -1,10 +1,22 @@
 {
-  "name": "ktl-meeting-minutes",
-  "version": "1.1.0",
+  "name": "ktl-skills",
+  "version": "1.0.0",
   "private": true,
-  "description": "Codex와 Claude Code용 KTL 회의록 플러그인 설치",
+  "description": "Codex와 Claude Code용 KTL 회의록 및 보도자료 플러그인 선택 설치",
   "bin": {
-    "ktl-meeting-minutes": "bin/install.cjs"
+    "ktl-skills": "bin/install.cjs"
   },
-  "files": ["bin/"]
+  "files": [
+    "bin/"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sngyu-KTL/ktl-skills.git"
+  }
 }

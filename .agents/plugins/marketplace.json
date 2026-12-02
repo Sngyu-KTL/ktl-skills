@@ -1,7 +1,7 @@
 {
-  "name": "ktl-minutes",
+  "name": "ktl-skills",
   "interface": {
-    "displayName": "KTL 회의록"
+    "displayName": "KTL 문서 작성"
   },
   "plugins": [
     {
@@ -9,6 +9,18 @@
       "source": {
         "source": "local",
         "path": "./plugins/ktl-meeting-minutes"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ktl-press-release",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ktl-press-release"
       },
       "policy": {
         "installation": "AVAILABLE",

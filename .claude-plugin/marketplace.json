@@ -1,7 +1,7 @@
 {
-  "name": "ktl-minutes",
+  "name": "ktl-skills",
   "metadata": {
-    "description": "KTL 한글 회의록 작성 플러그인"
+    "description": "KTL 회의록과 보도자료 작성 플러그인"
   },
   "owner": {
     "name": "Sngyu-KTL"
@@ -10,7 +10,12 @@
     {
       "name": "ktl-meeting-minutes",
       "source": "./plugins/ktl-meeting-minutes",
-      "description": "회의명, 일시, 장소, 참석자 정보를 먼저 확인하고, 한국산업기술시험원 별지 제3호서식으로 한 쪽짜리 한글 회의록을 작성합니다."
+      "description": "회의 정보를 확인하고 지정 한글 양식으로 회의록 작성"
+    },
+    {
+      "name": "ktl-press-release",
+      "source": "./plugins/ktl-press-release",
+      "description": "초안 유형에 맞춰 쉬운 한국어로 보도자료 작성"
     }
   ]
 }

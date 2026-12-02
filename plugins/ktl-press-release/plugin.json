@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ktl-press-release",
+  "version": "1.0.0",
+  "description": "초안의 유형과 발표 시점을 확인하고, 성과와 참가자에게 필요한 정보를 중심으로 KTL 보도자료를 작성합니다.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "KTL 보도자료",
+        "shortDescription": "초안 유형에 맞춘 한국어 보도자료 작성",
+        "longDescription": "초안의 유형과 발표 시점을 확인하고, 성과와 참가자에게 필요한 정보를 중심으로 KTL 보도자료를 작성합니다.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "초안 파일을 바탕으로 KTL 보도자료를 작성해 줘."
+        ]
+      }
+    }
+  }
+}

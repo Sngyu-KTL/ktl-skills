@@ -1,0 +1,4 @@
+interface:
+  display_name: "KTL 보도자료 작성"
+  short_description: "초안 파일을 바탕으로 성과와 의의가 드러나는 한국어 보도자료를 작성합니다."
+  default_prompt: "$ktl-press-release로 초안 파일을 바탕으로 성과가 드러나는 보도자료를 작성해 주세요."

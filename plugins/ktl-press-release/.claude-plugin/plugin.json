@@ -1,0 +1,8 @@
+{
+  "name": "ktl-press-release",
+  "version": "1.0.0",
+  "description": "초안의 유형과 발표 시점을 확인하고, 성과와 참가자에게 필요한 정보를 중심으로 KTL 보도자료를 작성합니다.",
+  "author": {
+    "name": "Sngyu-KTL"
+  }
+}
